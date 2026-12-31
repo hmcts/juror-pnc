@@ -11,7 +11,7 @@ plugins {
 }
 
 group = 'uk.gov.hmcts.juror'
-version = '5.35.0'
+version = '5.36.0'
 
 java {
   toolchain {
@@ -217,7 +217,7 @@ dependencies {
   implementation 'ch.qos.logback:logback-classic:1.6.8'
   implementation 'ch.qos.logback:logback-core:1.6.8'
   implementation 'org.apache.tomcat.embed:tomcat-embed-core:10.1.63'
-  implementation 'org.apache.tomcat.embed:tomcat-embed-websocket:10.1.62'
+  implementation 'org.apache.tomcat.embed:tomcat-embed-websocket:10.1.63'
   implementation 'org.apache.httpcomponents.client5:httpclient5'
   // END
 
@@ -263,7 +263,7 @@ dependencies {
   compileOnly 'jakarta.servlet:jakarta.servlet-api:6.1.0'
 
   // Validation
-  testImplementation 'org.wiremock:wiremock-standalone:3.13.2'
+  testImplementation 'org.wiremock:wiremock-standalone:3.13.3'
 
   testImplementation 'com.github.hmcts:fortify-client:1.4.10:all'
 

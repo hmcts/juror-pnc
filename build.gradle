@@ -11,7 +11,7 @@ plugins {
 }
 
 group = 'uk.gov.hmcts.juror'
-version = '5.35.0'
+version = '5.36.0'
 
 java {
   toolchain {
@@ -216,8 +216,8 @@ dependencies {
   // Dependency overrides (Can be removed once other dependencies get updates to resolve security issues)
   implementation 'ch.qos.logback:logback-classic:1.6.8'
   implementation 'ch.qos.logback:logback-core:1.6.8'
-  implementation 'org.apache.tomcat.embed:tomcat-embed-core:10.1.62'
-  implementation 'org.apache.tomcat.embed:tomcat-embed-websocket:10.1.62'
+  implementation 'org.apache.tomcat.embed:tomcat-embed-core:10.1.63'
+  implementation 'org.apache.tomcat.embed:tomcat-embed-websocket:10.1.63'
   implementation 'org.apache.httpcomponents.client5:httpclient5'
   // END
 
@@ -244,7 +244,7 @@ dependencies {
 
   // Database, repository
   implementation 'jakarta.persistence:jakarta.persistence-api:3.2.0'
-  implementation 'org.postgresql:postgresql:42.7.14'  // upgraded from 42.7.11 - CVE-2026-54291 fix
+  implementation 'org.postgresql:postgresql:42.7.15'  // upgraded from 42.7.11 - CVE-2026-54291 fix
 
   // Documentation, logging
   implementation group: 'org.projectlombok', name: 'lombok', version: lombokVersion
@@ -263,7 +263,7 @@ dependencies {
   compileOnly 'jakarta.servlet:jakarta.servlet-api:6.1.0'
 
   // Validation
-  testImplementation 'org.wiremock:wiremock-standalone:3.13.2'
+  testImplementation 'org.wiremock:wiremock-standalone:3.13.3'
 
   testImplementation 'com.github.hmcts:fortify-client:1.4.10:all'
 
